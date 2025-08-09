@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Functions</title>
+    </head>
+
+    <body>
+        <h1 id="result"></h1>
+        <h2 id="result2"></h2>
+        <h2 id="result3"></h2>
+        <h2 id="result4"></h2>
+
+        <script>
+
+            function welcome(){
+                document.getElementById("result").innerHTML = "Welcome to Codingal"
+            }
+            welcome()
+
+
+            function addition(){
+                var x = 10
+                var y = 20
+
+                var z = x + y
+
+                document.getElementById("result2").innerHTML = "The result of the addition is : " + z
+            }
+            addition()
+
+
+            function multiply(a , b){
+                var c = a * b
+
+                var text = "The result of the multiplication is : "
+
+                document.getElementById("result3").innerHTML = text + c
+            }
+            multiply(10 , 20)
+            
+
+            function res(p,q,r){
+                var s = p*q+r
+
+                var para = "The result is : "
+
+                document.getElementById("result4").innerHTML = para + s
+            }
+            res(2,3,4)
+
+        </script>
+
+    </body>
+</html>
+
+
+
